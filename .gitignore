@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+functions/node_modules/
+
+# Build output
+dist/
+functions/lib/
+.vite/
+
+# Environment & secrets — NEVER commit
+.env
+.env.local
+.env.*.local
+functions/.env
+functions/.env.*
+.firebaserc
+service-account*.json
+*-firebase-adminsdk-*.json
+
+# Firebase
+.firebase/
+firebase-debug.log
+
+# Alignment artifacts (bade files)
+alignment/*.wav
+alignment/*.mp3
+alignment/*.pdf
+alignment/transcript.json
+alignment/chunk_*.wav
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
